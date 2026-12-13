@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@types/node": "22.20.5",
-    "workerd": "1.20261006.1"
+    "workerd": "1.20261208.1"
   },
   "engines": {
     "node": ">=22"
